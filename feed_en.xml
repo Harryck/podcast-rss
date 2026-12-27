@@ -1,0 +1,296 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0"
+    xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd"
+    xmlns:content="http://purl.org/rss/1.0/modules/content/"
+    xmlns:podcast="https://podcastindex.org/namespace/1.0"
+    xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Real Fund Manager · Investment Podcast · Daily Digest</title>
+    <atom:link href="https://harryck.github.io/podcast-rss/feed_en.xml" rel="self" type="application/rss+xml"/>
+    <link>https://harryck.github.io/podcast-rss</link>
+    <language>en</language>
+    <description><![CDATA[A daily two-host English podcast in which Feite and Xiaoshui break down US and China market highlights, macro data, industries and named companies. This is information only, not investment advice.]]></description>
+    <itunes:subtitle>A daily two-host dialogue on global markets</itunes:subtitle>
+    <itunes:author>Feite &amp; Xiaoshui</itunes:author>
+    <itunes:email>harry19900711@gmail.com</itunes:email>
+    <itunes:image href="https://harryck.github.io/podcast-rss/cover_en.jpg?v=20261227"/>
+    <itunes:owner>
+      <itunes:name>Investment Dialogue</itunes:name>
+      <itunes:email>harry19900711@gmail.com</itunes:email>
+    </itunes:owner>
+    <itunes:category text="Investing"><itunes:category text="Business"/></itunes:category>
+    <itunes:explicit>no</itunes:explicit>
+    <itunes:type>episodic</itunes:type>
+    <itunes:keywords>investing,markets,podcast,US stocks,macro,semiconductors,bonds</itunes:keywords>
+    <item>
+        <title>Vol.75 · Real Fund Manager Daily Digest · December 27</title>
+        <description><![CDATA[How do you read Yale Hirsch's Santa Claus Rally statistics? Yale Hirsch defines the Santa Claus Rally as the last five sessions of the year plus the first two of the next; since 1950 the S&P 500 has risen about 78% of the time. How does the average gain compare with any seven sessions in a year? This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[How do you read Yale Hirsch's Santa Claus Rally statistics? Yale Hirsch defines the Santa Claus Rally as the last five sessions of the year plus the first two of the next; since 1950 the S&P 500 has risen about 78% of the time. How does the average gain compare with any seven sessions in a year? This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Sat, 26 Dec 2026 23:12:39 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-27.mp3" type="audio/mpeg" length="8894016"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-27.mp3</guid>
+        <itunes:duration>1112</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.74 · Real Fund Manager Daily Digest · December 26</title>
+        <description><![CDATA[How do you read thin holiday trading in the S&P 500 and Nasdaq? Major US indices are moving in tight ranges, with the ten-year Treasury yield and London gold showing no one-way move, so money is not yet treating inflation or credit stress as the main story. This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[How do you read thin holiday trading in the S&P 500 and Nasdaq? Major US indices are moving in tight ranges, with the ten-year Treasury yield and London gold showing no one-way move, so money is not yet treating inflation or credit stress as the main story. This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Fri, 25 Dec 2026 23:11:53 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-26.mp3" type="audio/mpeg" length="9199584"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-26.mp3</guid>
+        <itunes:duration>1150</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.73 · Real Fund Manager Daily Digest · December 25</title>
+        <description><![CDATA[With the Nasdaq and S&P 500 moving in tight ranges, how do you read Nvidia's acquisition of Hugging Face? Nvidia's acquisition of Hugging Face for more than ten billion dollars is the most closely watched overseas tech deal. This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[With the Nasdaq and S&P 500 moving in tight ranges, how do you read Nvidia's acquisition of Hugging Face? Nvidia's acquisition of Hugging Face for more than ten billion dollars is the most closely watched overseas tech deal. This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Thu, 24 Dec 2026 23:13:00 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-25.mp3" type="audio/mpeg" length="8937792"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-25.mp3</guid>
+        <itunes:duration>1117</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.72 · Real Fund Manager Daily Digest · December 24</title>
+        <description><![CDATA[Over the last two sessions, how far apart are the year-to-date gains on the Nasdaq, Russell 2000 and S&P 500? The Nasdaq and Russell 2000 are both up about ten percent this year, with the S&P 500 up nearly nine percent. This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[Over the last two sessions, how far apart are the year-to-date gains on the Nasdaq, Russell 2000 and S&P 500? The Nasdaq and Russell 2000 are both up about ten percent this year, with the S&P 500 up nearly nine percent. This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Wed, 23 Dec 2026 23:12:48 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-24.mp3" type="audio/mpeg" length="9746784"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-24.mp3</guid>
+        <itunes:duration>1218</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.71 · Real Fund Manager Daily Digest · December 23</title>
+        <description><![CDATA[How wide is the gap between Treasury yields and corporate borrowing costs? The ten-year Treasury sits near five percent, while borrowers such as CoreWeave and Oracle pay around sixteen percent on debt, a wide spread. Which years concentrate the refinancing pressure? This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[How wide is the gap between Treasury yields and corporate borrowing costs? The ten-year Treasury sits near five percent, while borrowers such as CoreWeave and Oracle pay around sixteen percent on debt, a wide spread. Which years concentrate the refinancing pressure? This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Tue, 22 Dec 2026 23:08:34 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-23.mp3" type="audio/mpeg" length="7510464"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-23.mp3</guid>
+        <itunes:duration>939</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.70 · Real Fund Manager Daily Digest · December 22</title>
+        <description><![CDATA[What are trading volume and volatility like in the two weeks before the holidays? Volume is light and volatility can run above normal. Alphabet has been shipping models quickly, with Gemini adding agents and a calendar assistant. Why plug features into mail and calendar? This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[What are trading volume and volatility like in the two weeks before the holidays? Volume is light and volatility can run above normal. Alphabet has been shipping models quickly, with Gemini adding agents and a calendar assistant. Why plug features into mail and calendar? This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Tue, 22 Dec 2026 11:43:58 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-22.mp3" type="audio/mpeg" length="6522912"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-22.mp3</guid>
+        <itunes:duration>815</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.69 · Real Fund Manager Daily Digest · December 21</title>
+        <description><![CDATA[Why is Oracle's backlog being discussed again over the last two sessions? Oracle disclosed after quarter-end that some contracts previously booked at a loss were re-signed in December on similar or better terms. What about the demand inflation feared early in the year? This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[Why is Oracle's backlog being discussed again over the last two sessions? Oracle disclosed after quarter-end that some contracts previously booked at a loss were re-signed in December on similar or better terms. What about the demand inflation feared early in the year? This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Sun, 20 Dec 2026 23:16:55 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-21.mp3" type="audio/mpeg" length="7693344"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-21.mp3</guid>
+        <itunes:duration>962</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.68 · Real Fund Manager Daily Digest · December 20</title>
+        <description><![CDATA[Why has the US robotics theme heated up again over the last two sessions? Exal opened its first multi-tenant facility in Atlanta, renting automated warehouse capacity by the hour to mid-size retailers and consumer brands. Qualcomm also works with SpaceX on Starlink—where does it sit in this chain? This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[Why has the US robotics theme heated up again over the last two sessions? Exal opened its first multi-tenant facility in Atlanta, renting automated warehouse capacity by the hour to mid-size retailers and consumer brands. Qualcomm also works with SpaceX on Starlink—where does it sit in this chain? This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Sat, 19 Dec 2026 23:13:17 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-20.mp3" type="audio/mpeg" length="7327872"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-20.mp3</guid>
+        <itunes:duration>916</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.67 · Real Fund Manager Daily Digest · December 19</title>
+        <description><![CDATA[How should we read this broad rally in US stocks over the last two sessions? On December 17, US stocks were broadly higher, with only a few decliners like Shopify and FICO. Defensives like Eli Lilly, Johnson & Johnson, Coca-Cola and Walmart did not rise—did money rotate into semiconductors? This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[How should we read this broad rally in US stocks over the last two sessions? On December 17, US stocks were broadly higher, with only a few decliners like Shopify and FICO. Defensives like Eli Lilly, Johnson & Johnson, Coca-Cola and Walmart did not rise—did money rotate into semiconductors? This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Fri, 18 Dec 2026 23:09:40 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-19.mp3" type="audio/mpeg" length="7322112"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-19.mp3</guid>
+        <itunes:duration>915</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.66 · Real Fund Manager Daily Digest · December 18</title>
+        <description><![CDATA[How should we read overseas rates and oil together? The Bank of England held at four percent and hinted at a February hike. Graham Capital notes Brent fell from about 110 dollars to near 90. What does Brent near 90 tell us? Cheaper oil eases inflation, but policy rates may stay high longer. This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[How should we read overseas rates and oil together? The Bank of England held at four percent and hinted at a February hike. Graham Capital notes Brent fell from about 110 dollars to near 90. What does Brent near 90 tell us? Cheaper oil eases inflation, but policy rates may stay high longer. This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Thu, 17 Dec 2026 23:15:28 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-18.mp3" type="audio/mpeg" length="6972480"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-18.mp3</guid>
+        <itunes:duration>872</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.65 · Real Fund Manager Daily Digest · December 17</title>
+        <description><![CDATA[What did the Treasury yield curve say over the last two sessions? The two-year yield is near 4.7 percent and the ten-year just under 4.9 percent, so the curve is essentially flat. What is the market waiting for with a flat curve? This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[What did the Treasury yield curve say over the last two sessions? The two-year yield is near 4.7 percent and the ten-year just under 4.9 percent, so the curve is essentially flat. What is the market waiting for with a flat curve? This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Wed, 16 Dec 2026 23:16:25 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-17.mp3" type="audio/mpeg" length="6835104"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-17.mp3</guid>
+        <itunes:duration>854</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.64 · Real Fund Manager Daily Digest · December 16</title>
+        <description><![CDATA[After November's producer price index, what was Darius Dale's read? He says the data lowered the odds of a sustained risk-on regime, with no new policy signal challenging the prevailing theme. So more a change in pace than a reversal? This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[After November's producer price index, what was Darius Dale's read? He says the data lowered the odds of a sustained risk-on regime, with no new policy signal challenging the prevailing theme. So more a change in pace than a reversal? This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Wed, 16 Dec 2026 13:15:37 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-16.mp3" type="audio/mpeg" length="6920352"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-16.mp3</guid>
+        <itunes:duration>865</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.63 · Real Fund Manager Daily Digest · December 15</title>
+        <description><![CDATA[The Nasdaq is down about fifteen to sixteen percent. Ackman says the biggest risk has shifted from rich valuations? To disruption by AI. Yet he argues short-term markets run on sentiment, and a pullback can be an opportunity if you hold for months. This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[The Nasdaq is down about fifteen to sixteen percent. Ackman says the biggest risk has shifted from rich valuations? To disruption by AI. Yet he argues short-term markets run on sentiment, and a pullback can be an opportunity if you hold for months. This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Mon, 14 Dec 2026 23:12:22 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-15.mp3" type="audio/mpeg" length="6704928"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-15.mp3</guid>
+        <itunes:duration>838</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.62 · Real Fund Manager Daily Digest · December 14</title>
+        <description><![CDATA[Nvidia missed a filing deadline for the first time since 2006 and disclosed a material weakness in internal controls. Why didn't the market crack? What mattered was that the incoming finance chief clarified where the money goes and what it owes. This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[Nvidia missed a filing deadline for the first time since 2006 and disclosed a material weakness in internal controls. Why didn't the market crack? What mattered was that the incoming finance chief clarified where the money goes and what it owes. This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Sun, 13 Dec 2026 23:10:51 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-14.mp3" type="audio/mpeg" length="7516512"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-14.mp3</guid>
+        <itunes:duration>940</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.61 · Real Fund Manager Daily Digest · December 13</title>
+        <description><![CDATA[Oil fell seven percent in a day and the ten-year Treasury yield slipped back to about four point nine percent. How should we read those two numbers? Falling oil usually cools inflation expectations, so lower yields follow. This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[Oil fell seven percent in a day and the ten-year Treasury yield slipped back to about four point nine percent. How should we read those two numbers? Falling oil usually cools inflation expectations, so lower yields follow. This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Sat, 12 Dec 2026 23:15:01 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-13.mp3" type="audio/mpeg" length="8149248"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-13.mp3</guid>
+        <itunes:duration>1019</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.60 · Real Fund Manager Daily Digest · December 12</title>
+        <description><![CDATA[The S&P 500 and Nasdaq pulled back from highs and the VIX rose. How should we read this pullback? Darius Dale calls it a correction rather than a bear market: credit spreads have not broken, marginal participants have not cleared out, and rates, AI fears and the mix of both are all triggers. This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[The S&P 500 and Nasdaq pulled back from highs and the VIX rose. How should we read this pullback? Darius Dale calls it a correction rather than a bear market: credit spreads have not broken, marginal participants have not cleared out, and rates, AI fears and the mix of both are all triggers. This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Fri, 11 Dec 2026 23:20:20 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-12.mp3" type="audio/mpeg" length="8563104"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-12.mp3</guid>
+        <itunes:duration>1070</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.59 · Real Fund Manager Daily Digest · December 11</title>
+        <description><![CDATA[The market fell about 2% in a session. Which part is worrying investors? The worry is credit. Less consumer borrowing means lower spending and pressure on earnings. Compare the dot-com bubble, when companies had high valuations but low profits. Nvidia today has a gross margin above 70%, a much stronger balance sheet. This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[The market fell about 2% in a session. Which part is worrying investors? The worry is credit. Less consumer borrowing means lower spending and pressure on earnings. Compare the dot-com bubble, when companies had high valuations but low profits. Nvidia today has a gross margin above 70%, a much stronger balance sheet. This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Thu, 10 Dec 2026 23:14:07 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-11.mp3" type="audio/mpeg" length="8824608"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-11.mp3</guid>
+        <itunes:duration>1103</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.58 · Real Fund Manager Daily Digest · December 10</title>
+        <description><![CDATA[The S&P 500 closed at 7,258, essentially flat. How do we read that? On December 9 the S&P 500 closed at 7,258, essentially flat. The Nasdaq rose 0.16% to 24,063, the Russell 2000 gained 0.68%, and the VIX slipped to 20.7. The surface was calm, but rates were being repriced. This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[The S&P 500 closed at 7,258, essentially flat. How do we read that? On December 9 the S&P 500 closed at 7,258, essentially flat. The Nasdaq rose 0.16% to 24,063, the Russell 2000 gained 0.68%, and the VIX slipped to 20.7. The surface was calm, but rates were being repriced. This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Wed, 09 Dec 2026 23:12:15 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-10.mp3" type="audio/mpeg" length="10293120"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-10.mp3</guid>
+        <itunes:duration>1287</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.57 · Real Fund Manager Daily Digest · December 9</title>
+        <description><![CDATA[The S&P 500 fell about 10% in November and then recovered part of it. How should we read that swing? Two forces are at work. By October the S&P 500 was up 11% for the year, then fell 10% in November before recovering on strong earnings expectations. This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[The S&P 500 fell about 10% in November and then recovered part of it. How should we read that swing? Two forces are at work. By October the S&P 500 was up 11% for the year, then fell 10% in November before recovering on strong earnings expectations. This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Tue, 08 Dec 2026 23:11:38 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-09.mp3" type="audio/mpeg" length="7490880"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-09.mp3</guid>
+        <itunes:duration>936</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.56 · Real Fund Manager Daily Digest · December 8</title>
+        <description><![CDATA[US markets have been quiet lately, with the S&P 500 and Nasdaq moving in a narrow range. How should we read that? Markets are waiting. Morningstar's Dave Sekera notes the PCE price index is still up 2.9% year on year, well above the Fed's target, with the 10-year Treasury yield near 4%. This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[US markets have been quiet lately, with the S&P 500 and Nasdaq moving in a narrow range. How should we read that? Markets are waiting. Morningstar's Dave Sekera notes the PCE price index is still up 2.9% year on year, well above the Fed's target, with the 10-year Treasury yield near 4%. This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Mon, 07 Dec 2026 23:12:29 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-08.mp3" type="audio/mpeg" length="6716160"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-08.mp3</guid>
+        <itunes:duration>840</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.55 · Real Fund Manager Daily Digest · December 7</title>
+        <description><![CDATA[Anthropic is seeking to raise $85 billion at a valuation above $1 trillion. How should we read those numbers? Revenue and compute commitments are scaling together: third-quarter revenue rose 47% quarter on quarter to $33 billion over nine months, while future compute commitments near $900 billion equal about 13 years. This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[Anthropic is seeking to raise $85 billion at a valuation above $1 trillion. How should we read those numbers? Revenue and compute commitments are scaling together: third-quarter revenue rose 47% quarter on quarter to $33 billion over nine months, while future compute commitments near $900 billion equal about 13 years. This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Sun, 06 Dec 2026 23:14:35 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-07.mp3" type="audio/mpeg" length="9655488"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-07.mp3</guid>
+        <itunes:duration>1207</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.54 · Real Fund Manager Daily Digest · December 6</title>
+        <description><![CDATA[Nvidia delayed its quarterly filing. Why the sharp US selloff over these two sessions? The pullback widened. For the next month, Nvidia headlines may drive prices more than fundamentals. In Ben Hunt's funding chain, where exactly is the weak link? This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[Nvidia delayed its quarterly filing. Why the sharp US selloff over these two sessions? The pullback widened. For the next month, Nvidia headlines may drive prices more than fundamentals. In Ben Hunt's funding chain, where exactly is the weak link? This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Sat, 05 Dec 2026 23:09:50 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-06.mp3" type="audio/mpeg" length="6473952"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-06.mp3</guid>
+        <itunes:duration>809</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.53 · Real Fund Manager Daily Digest · December 5</title>
+        <description><![CDATA[OpenAI's annualized revenue was about $50 billion at the end of November, roughly 20% below its internal target. How should we read that? According to public information, OpenAI's annualized revenue was about $50 billion at the end of November, 20% below its fourth-quarter target. This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[OpenAI's annualized revenue was about $50 billion at the end of November, roughly 20% below its internal target. How should we read that? According to public information, OpenAI's annualized revenue was about $50 billion at the end of November, 20% below its fourth-quarter target. This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Fri, 04 Dec 2026 23:11:18 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-05.mp3" type="audio/mpeg" length="7521408"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-05.mp3</guid>
+        <itunes:duration>940</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.52 · Real Fund Manager Daily Digest · December 4</title>
+        <description><![CDATA[The ten-year Treasury yield rose from 4.95% to 5.06% and touched 5.07%. How should we read that? On the Treasury's numbers the yield also touched 5.07% recently. A higher discount rate hits long-duration assets first. How much annual depreciation does $5 trillion of capex spread over five years imply? This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[The ten-year Treasury yield rose from 4.95% to 5.06% and touched 5.07%. How should we read that? On the Treasury's numbers the yield also touched 5.07% recently. A higher discount rate hits long-duration assets first. How much annual depreciation does $5 trillion of capex spread over five years imply? This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Thu, 03 Dec 2026 23:09:51 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-04.mp3" type="audio/mpeg" length="7546752"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-04.mp3</guid>
+        <itunes:duration>943</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.51 · Real Fund Manager Daily Digest · December 3</title>
+        <description><![CDATA[How should we read Nvidia's drawdown over the last few sessions? It fell about 35% from its October peak and nearly halved at the worst. It closed near $125 on the Friday before Thanksgiving. What happened next? It jumped about 30% the next session. This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[How should we read Nvidia's drawdown over the last few sessions? It fell about 35% from its October peak and nearly halved at the worst. It closed near $125 on the Friday before Thanksgiving. What happened next? It jumped about 30% the next session. This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Wed, 02 Dec 2026 23:08:23 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-03.mp3" type="audio/mpeg" length="8229888"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-03.mp3</guid>
+        <itunes:duration>1029</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.50 · Real Fund Manager Daily Digest · December 2</title>
+        <description><![CDATA[Good morning, everyone. I'm Feite. Today is December 2, and we'll walk through the key market points from both the US and China over the last trading sessions. The ten-year Treasury yield has been climbing. What does that mean for companies that rely on financing to build out computing capacity? This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[Good morning, everyone. I'm Feite. Today is December 2, and we'll walk through the key market points from both the US and China over the last trading sessions. The ten-year Treasury yield has been climbing. What does that mean for companies that rely on financing to build out computing capacity? This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Tue, 01 Dec 2026 23:07:06 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-02.mp3" type="audio/mpeg" length="8523936"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-02.mp3</guid>
+        <itunes:duration>1065</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+    <item>
+        <title>Vol.49 · Real Fund Manager Daily Digest · December 1</title>
+        <description><![CDATA[Feite and Xiaoshui review December 1, 2026 market highlights across the US and China, then discuss macro data, industries and named companies. This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[Feite and Xiaoshui review December 1, 2026 market highlights across the US and China, then discuss macro data, industries and named companies. This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Mon, 30 Nov 2026 23:07:48 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-01.mp3" type="audio/mpeg" length="8404992"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-01.mp3</guid>
+        <itunes:duration>1051</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
+  </channel>
+</rss>
