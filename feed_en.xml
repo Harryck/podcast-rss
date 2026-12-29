@@ -13,7 +13,7 @@
     <itunes:subtitle>A daily two-host dialogue on global markets</itunes:subtitle>
     <itunes:author>Feite &amp; Xiaoshui</itunes:author>
     <itunes:email>harry19900711@gmail.com</itunes:email>
-    <itunes:image href="https://harryck.github.io/podcast-rss/cover_en.jpg?v=20261229"/>
+    <itunes:image href="https://harryck.github.io/podcast-rss/cover_en.jpg?v=20261230"/>
     <itunes:owner>
       <itunes:name>Investment Dialogue</itunes:name>
       <itunes:email>harry19900711@gmail.com</itunes:email>
@@ -22,6 +22,16 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:keywords>investing,markets,podcast,US stocks,macro,semiconductors,bonds</itunes:keywords>
+    <item>
+        <title>Vol.78 · Real Fund Manager Daily Digest · December 30</title>
+        <description><![CDATA[How do you read the US market decline on December 29? The S&P 500 fell 0.34% to 7,393.40, the Nasdaq slipped 0.61% and the Dow eased 0.05%. Why did semiconductors and memory stocks fall harder? Micron fell 4.54%, ARM dropped 3.92%, and ASML and Broadcom lost over 1%, as investors trimmed high-valuation compute names. This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[How do you read the US market decline on December 29? The S&P 500 fell 0.34% to 7,393.40, the Nasdaq slipped 0.61% and the Dow eased 0.05%. Why did semiconductors and memory stocks fall harder? Micron fell 4.54%, ARM dropped 3.92%, and ASML and Broadcom lost over 1%, as investors trimmed high-valuation compute names. This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Tue, 29 Dec 2026 23:11:52 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2026-12-30.mp3" type="audio/mpeg" length="8404704"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2026-12-30.mp3</guid>
+        <itunes:duration>1051</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
         <title>Vol.77 · Real Fund Manager Daily Digest · December 29</title>
         <description><![CDATA[How do you read the modest US index declines on December 28? The S&P 500 fell 0.16% to 7,418.97, the Nasdaq slipped 0.38% and the Dow eased 0.11%. Why did the Philadelphia Semiconductor Index rise while the broad market fell? This is information only, not investment advice.]]></description>
