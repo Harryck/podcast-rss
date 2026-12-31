@@ -13,7 +13,7 @@
     <itunes:subtitle>A daily two-host dialogue on global markets</itunes:subtitle>
     <itunes:author>Feite &amp; Xiaoshui</itunes:author>
     <itunes:email>harry19900711@gmail.com</itunes:email>
-    <itunes:image href="https://harryck.github.io/podcast-rss/cover_en.jpg?v=20261231"/>
+    <itunes:image href="https://harryck.github.io/podcast-rss/cover_en.jpg?v=20270101"/>
     <itunes:owner>
       <itunes:name>Investment Dialogue</itunes:name>
       <itunes:email>harry19900711@gmail.com</itunes:email>
@@ -22,6 +22,16 @@
     <itunes:explicit>no</itunes:explicit>
     <itunes:type>episodic</itunes:type>
     <itunes:keywords>investing,markets,podcast,US stocks,macro,semiconductors,bonds</itunes:keywords>
+    <item>
+        <title>Vol.80 · Real Fund Manager Daily Digest · January 1</title>
+        <description><![CDATA[Why did US stocks fall for a fourth straight session on December 31, and by how much? The Dow fell 0.88%, the S&P 500 0.90% and the Nasdaq 0.96%, a fourth straight decline; all three gained under 7% for the year. How did the 10-year Treasury yield and dollar index move that day? This is information only, not investment advice.]]></description>
+        <content:encoded><![CDATA[Why did US stocks fall for a fourth straight session on December 31, and by how much? The Dow fell 0.88%, the S&P 500 0.90% and the Nasdaq 0.96%, a fourth straight decline; all three gained under 7% for the year. How did the 10-year Treasury yield and dollar index move that day? This is information only, not investment advice.]]></content:encoded>
+        <pubDate>Thu, 31 Dec 2026 23:11:01 +0000</pubDate>
+        <enclosure url="https://harryck.github.io/podcast-rss/english_2027-01-01.mp3" type="audio/mpeg" length="8534880"/>
+        <guid isPermaLink="false">https://harryck.github.io/podcast-rss/english_2027-01-01.mp3</guid>
+        <itunes:duration>1067</itunes:duration>
+        <itunes:explicit>no</itunes:explicit>
+    </item>
     <item>
         <title>Vol.79 · Real Fund Manager Daily Digest · December 31</title>
         <description><![CDATA[Why did all three US indices fall on December 30, and by how much? The Dow fell 0.98%, the S&P 500 dropped 0.84% and the Nasdaq slipped 0.83%, a third straight decline. How strong was the hiking language in the Fed minutes? This is information only, not investment advice.]]></description>
